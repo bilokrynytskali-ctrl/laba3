@@ -1,0 +1,34 @@
+.body{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.table{
+    border-spacing: 0;
+    width: 500px;
+}
+
+.green{
+    background-color: rgb(187, 245, 187);
+}
+.table th{
+    border: 2px solid black; 
+    padding: 5px 10px;
+}
+
+.table td{
+    border: 1px solid black;
+    padding: 5px 10px;
+}
+
+.c-1{
+    background-color: rgb(170, 192, 231);
+}
+
+.c-2{
+    background-color: rgb(170, 192, 231);
+}
+
+.c-3{
+    background-color: rgb(170, 192, 231);
+}

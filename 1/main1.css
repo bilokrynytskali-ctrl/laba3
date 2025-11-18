@@ -1,0 +1,27 @@
+.body{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.table td{
+    border: 1px solid #6395ff; 
+    padding: 5px 10px;
+}
+
+.table th{
+    border: 1px solid #6395ff;
+    padding: 5px 10px;
+}
+.table{
+    border-spacing: 0;
+    width: 500px;
+}
+
+.table thead{
+    background-color: #dae1f8;
+}
+
+.table tfoot td{
+    background-color: #5776b1;
+    color: #fff;
+    text-align: right;
+}

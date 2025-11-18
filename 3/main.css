@@ -1,0 +1,112 @@
+.body{
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f6fb;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.table {
+    width: 90%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.head {
+    background-color: #2384d3;
+    color: white;
+    text-align: center;
+}
+
+.head th {
+  padding: 12px 15px;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+}
+
+.table td {
+    padding: 12px 15px;
+    font-size: 14px;
+    border-bottom: 1px solid #e6e9ef;
+    vertical-align: top;
+    text-align: center;
+}
+
+.updated{
+    color: rgb(200, 200, 200);
+    font-size: 12px;
+}
+
+.big{
+    display: inline-block;
+    width: 80px;       
+    padding: 4px 0;
+    text-align: center;
+    border-radius: 15px;
+    color: #fff;
+    background-color: #3b82f6;
+    font-size: 13px;
+    font-weight: 500;
+    box-sizing: border-box;
+}
+
+
+.four{
+    padding: 4px 10px;
+    border-radius: 15px;
+    color: rgb(255, 255, 255);
+    background-color: #3b82f6;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.three{
+    padding: 4px 10px;
+    border-radius: 15px;
+    color: rgb(255, 255, 255);
+    background-color: #22c55e;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.one{
+    padding: 4px 10px;
+    border-radius: 15px;
+    color: rgb(255, 255, 255);
+    background-color: #f94316;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.five{
+    padding: 4px 10px;
+    border-radius: 15px;
+    color: rgb(255, 255, 255);
+    background-color: #1e3a8a;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.two{
+    padding: 4px 10px;
+    border-radius: 15px;
+    color: rgb(255, 255, 255);
+    background-color: #f97316;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+tbody tr:nth-child(2n){
+    background-color: rgb(216, 214, 214);
+}
+
+tbody tr:nth-child(2n+1){
+    background-color: white;
+}
+
+tbody tr:hover td{
+    background-color: rgb(180, 211, 241);
+}
